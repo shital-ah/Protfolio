@@ -1,0 +1,298 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    font-family: "Open Sans", sans-serif;
+}
+
+/* reset style  */
+* {
+    padding: 0;
+    margin: 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* common style */
+.commom-btn {
+    background-color: #FD6E0A;
+    padding: 10px 20px;
+    border-radius: 12px;
+    font-weight: bold;
+    font-size: 22px;
+    color: white;
+    border: none;
+    cursor: pointer;
+
+}
+
+.commom-btnoutline {
+    background-color: white;
+    padding: 10px 20px;
+    border-radius: 12px;
+    font-weight: bold;
+    font-size: 22px;
+    color: #FD6E0A;
+    border: 1px solid #FD6E0A;
+    cursor: pointer;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+nav {
+    /* background-color: beige; */
+    display: flex;
+    justify-content: space-between;
+
+    padding: 12px;
+}
+
+ul {
+    /* background-color: beige; */
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    gap: 10px;
+    align-items: center;
+}
+
+ul li a {
+    text-decoration: none;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 32px;
+}
+
+.it {
+    color: #FD6E0A;
+
+}
+
+/* hero-parent style  */
+.hero-parent-root {
+    background-color: #fff8f3;
+}
+
+.hero-parent {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+
+
+
+}
+
+.hero-left-p-1 {
+    font-size: 20px;
+    font-weight: 600px;
+}
+
+.hero-left h2 {
+    font-weight: bold;
+    font-size: 40px;
+    margin-bottom: 12px;
+}
+
+.hero-left div {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+hero-left-btn-parent {
+    margin-top: 12px;
+}
+
+/* about us css */
+.about-parent {
+    background-color: #fff8f3;
+    margin: 70px auto;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+
+}
+
+.about-parent p {
+    margin: 20px 0;
+}
+
+.about-box-card {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.about-box-card div {
+    background-color: #ffe4d1;
+    padding: 5px;
+    border-radius: 5px;
+    border-style: groove;
+}
+
+
+/* what-i-do css */
+.what-i-do {
+    background-color: #fff8f3;
+    margin: 70px auto;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+}
+
+.what-i-do p {
+    margin: 20px;
+}
+
+.what-i-do-box {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.what-i-do-box div {
+    background-color: #ffe4d1;
+    padding: 5px;
+    border-radius: 5px;
+    border-style:/;
+}
+
+.container{
+    width: 80%;
+    margin: auto;
+}
+.resume{
+    padding: 80px;
+}
+.title{
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 60px;
+
+}
+.resume-container{
+    display: flex;
+    gap: 50px;
+}
+.column{
+    flex: 1;
+}
+.column h3{
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+.column-item{
+    border-bottom: 1 solid #c0bdbd;
+    padding: 25px 0;
+    padding-bottom: 30px;
+    margin-bottom: 30px;
+    border-bottom: 1px solid #c0bdbd;
+}
+.column-item h4{
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+.column-item h5{
+    color: #63605d;
+    font-size: 18px;
+    margin-bottom: 15px;
+    font-weight: 500;
+}
+.column-item p{
+    color:dark black;
+}
+.cvbtn-box{
+    text-align: center;
+    margin-top: 50px;
+
+}
+.cvbtn-box button{
+    background-color: #FD6E0A;
+    color: #ffffff;
+    border: none;
+    padding: 15 35;
+    font-size: 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    
+    
+}
+.cvbtn-box button:hover{
+    background-color: #856530;
+}
+.work-section{
+    padding: 60px 20px;
+    text-align: center;
+}
+.work-title{
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 40px;
+}
+.works-grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+.word-card{
+    overflow: hidden;
+    border-radius: 8px;
+}
+.work-card img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+/* heigt difference create korar jonno */
+.word-card.tall{
+    grid-row: span 2;
+    height:380px;
+}
+.work-card.short{
+    height: px;
+}
+/* footer  */
+
+
+.footer-section{
+    background-color: #fdf1e7;
+    padding: 60px 20px;
+    
+}
+.footer-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+.connect p{
+    margin: 15px 0;
+    color: #555;
+
+
+
+}
+.social-icon img{
+    display: inline block;
+    margin: 15px;
+
+
+}
+.footer-form form{
+    display: flex;
+    flex-direction: column;
+    gap: 15px
+    ;
+
+}
